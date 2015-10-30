@@ -2,4 +2,4 @@
 
   * [Prepros](https://github.com/wvuweb/brand-patterns/wiki/Prepros-and-Brand-Patterns)
   * [Mixture](https://github.com/wvuweb/brand-patterns/wiki/Mixture-and-Brand-Patterns)
-  * Codekit _(someone write docs for Codekit!)_
+  * [Codekit](https://github.com/wvuweb/brand-patterns/wiki/Codekit-and-Brand-Patterns)
